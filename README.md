@@ -34,6 +34,8 @@ fork ▶ collect ▶ gate ▶ build ▶ serve ▶ install
 
 > **Serve** — 编译产物与固件统一分发在 [`down.dllkids.xyz`](https://down.dllkids.xyz/)
 
+> **Updates** — 更新动态与踩坑记录：[X @kenzok8](https://x.com/kenzok8)
+
 ---
 
 ### `// MODULES`
