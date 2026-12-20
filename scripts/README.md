@@ -64,7 +64,7 @@ ash install.sh list                     # 查看安装状态与版本
 
 | 变量 | 默认 | 说明 |
 |---|---|---|
-| `GH_PROXY` | `https://ghfast.top/` | GitHub 镜像前缀；设为空字符串则只直连 |
+| `GH_PROXY` | `https://gh-proxy.com/` | GitHub 镜像前缀；设为空字符串则只直连 |
 | `DAEDE_CORE` | `both` | daede 装哪个核心：`dae` / `daed` / `both` |
 | `SKIP_BTF` | `0` | 设为 `1` 跳过 BTF 检查与补装 |
 | `ONEKEY_PURGE_USQUE_ACCOUNT` | `0` | 设为 `1` 允许非交互下删除 usque 账号文件（见下） |

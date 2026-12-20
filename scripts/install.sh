@@ -12,7 +12,7 @@
 #   ash install.sh list                   # 查看安装状态
 #
 # 环境变量：
-#   GH_PROXY：GitHub 镜像前缀，默认 https://ghfast.top/；设为空字符串则只直连。
+#   GH_PROXY：GitHub 镜像前缀，默认 https://gh-proxy.com/；设为空字符串则只直连。
 #   SKIP_BTF=1 跳过 BTF 检查与补装。
 #   ONEKEY_PURGE_USQUE_ACCOUNT=1 允许非交互下删除 usque 账号文件（默认需二次确认）。
 #
@@ -39,7 +39,7 @@ USQUE_API="https://api.github.com/repos/kenzok8/openwrt-usque/releases/latest"
 DAEDE_API="https://api.github.com/repos/kenzok8/openwrt-daede/releases/latest"
 
 PLUGINS="clashoo daede honk tower usque"
-GH_PROXY="${GH_PROXY:-https://ghfast.top/}"
+GH_PROXY="${GH_PROXY:-https://gh-proxy.com/}"
 
 # 全局状态（detect_env / setup_feed 填充）
 PM=""; SDK=""; ARCH=""; FEED_ARCH=""; FEED_URL=""; FEEDS_FILE=""; EXT=""
