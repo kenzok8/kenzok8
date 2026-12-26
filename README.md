@@ -105,6 +105,34 @@ fork ▶ collect ▶ gate ▶ build ▶ serve ▶ install
 
 ---
 
+<a id="support"></a>
+
+### `// SUPPORT`
+
+> 开源维护、每日自动构建与真机测试持续运转。如果这些项目帮你省下了折腾的时间，欢迎自愿赞助支持：
+
+| Channel | Details |
+|:---|:---|
+| **USDT (TRC20)** | `TP8cKz1u9tooFnVd6ohifduNFTAnk25eSe` |
+| **USDC / USDT (BEP20 / Arbitrum / Base)** | `0x04D4A356aA04253b29407DaE67FF28447147782c` |
+| **VPS (BandwagonHost)** | [搬瓦工官方直达](https://bwh1.net/aff.php?aff=27684) — 作者自用线路机，支持支付宝，通过此链接选购可支持项目维护 |
+
+<details>
+<summary><b>📱 QR_CODES</b> — 展开扫码赞赏（TRC20 / BEP20）</summary>
+<br>
+
+<div align="center">
+
+| USDT (TRC20) | USDC / USDT (BEP20 / Arbitrum / Base) |
+|:---:|:---:|
+| <img src="./assets/usdt-trc20.png" width="160" alt="USDT TRC20 QR"> | <img src="./assets/usdc-evm.png" width="160" alt="USDC EVM QR"> |
+
+</div>
+
+</details>
+
+---
+
 <div align="center">
 
 ```
